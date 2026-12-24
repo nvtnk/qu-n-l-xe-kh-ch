@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Form version="1.3" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="0" />
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+  </SyntheticProperties>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblTitle" min="580" pref="580" max="580" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="610" pref="610" max="610" attributes="0" />
+            <Component id="lblAccount" min="170" pref="170" max="170" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="790" pref="790" max="790" attributes="0" />
+            <Component id="btnBack" min="148" pref="148" max="148" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblInfo" min="400" pref="400" max="400" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblMa" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="lblBien" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="644" pref="644" max="644" attributes="0" />
+            <Component id="lblLoai" min="294" pref="294" max="294" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="txtMa" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="txtBien" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="644" pref="644" max="644" attributes="0" />
+            <Component id="cboLoai" min="294" pref="294" max="294" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblGhe" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="lblStatus" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="txtGhe" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="cboTrangThai" min="280" pref="280" max="280" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="btnThem" min="110" pref="110" max="110" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="144" pref="144" max="144" attributes="0" />
+            <Component id="btnSua" min="110" pref="110" max="110" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="264" pref="264" max="264" attributes="0" />
+            <Component id="btnXoa" min="110" pref="110" max="110" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="384" pref="384" max="384" attributes="0" />
+            <Component id="btnMoi" min="130" pref="130" max="130" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblList" min="400" pref="400" max="400" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="586" pref="586" max="586" attributes="0" />
+            <Component id="txtTim" min="230" pref="230" max="230" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="826" pref="826" max="826" attributes="0" />
+            <Component id="btnTim" min="112" pref="112" max="112" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="scrollBang" min="914" pref="914" max="914" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="tong" min="700" pref="700" max="700" attributes="0" />
+          </Group>
+        </Group>
+        <EmptySpace min="24" pref="24" max="24" attributes="0" />
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <Group type="103" attributes="0">
+            <EmptySpace min="14" pref="14" max="14" attributes="0" />
+            <Component id="lblTitle" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Component id="lblAccount" min="32" pref="32" max="32" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="14" pref="14" max="14" attributes="0" />
+            <Component id="btnBack" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="62" pref="62" max="62" attributes="0" />
+            <Component id="lblInfo" min="28" pref="28" max="28" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="98" pref="98" max="98" attributes="0" />
+            <Component id="lblMa" min="22" pref="22" max="22" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="98" pref="98" max="98" attributes="0" />
+            <Component id="lblBien" min="22" pref="22" max="22" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="98" pref="98" max="98" attributes="0" />
+            <Component id="lblLoai" min="22" pref="22" max="22" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="122" pref="122" max="122" attributes="0" />
+            <Component id="txtMa" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="122" pref="122" max="122" attributes="0" />
+            <Component id="txtBien" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="122" pref="122" max="122" attributes="0" />
+            <Component id="cboLoai" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="166" pref="166" max="166" attributes="0" />
+            <Component id="lblGhe" min="22" pref="22" max="22" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="166" pref="166" max="166" attributes="0" />
+            <Component id="lblStatus" min="22" pref="22" max="22" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="190" pref="190" max="190" attributes="0" />
+            <Component id="txtGhe" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="190" pref="190" max="190" attributes="0" />
+            <Component id="cboTrangThai" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="238" pref="238" max="238" attributes="0" />
+            <Component id="btnThem" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="238" pref="238" max="238" attributes="0" />
+            <Component id="btnSua" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="238" pref="238" max="238" attributes="0" />
+            <Component id="btnXoa" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="238" pref="238" max="238" attributes="0" />
+            <Component id="btnMoi" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="292" pref="292" max="292" attributes="0" />
+            <Component id="lblList" min="30" pref="30" max="30" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="292" pref="292" max="292" attributes="0" />
+            <Component id="txtTim" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="292" pref="292" max="292" attributes="0" />
+            <Component id="btnTim" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="338" pref="338" max="338" attributes="0" />
+            <Component id="scrollBang" min="270" pref="270" max="270" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="618" pref="618" max="618" attributes="0" />
+            <Component id="tong" min="26" pref="26" max="26" attributes="0" />
+          </Group>
+        </Group>
+        <EmptySpace min="18" pref="18" max="18" attributes="0" />
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblTitle">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Quản lý xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="25" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAccount">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnBack">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Về trang chính" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblInfo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Thông tin xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="19" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblMa">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Mã xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblBien">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Biển số" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblLoai">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Loại xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtMa" />
+    <Component class="javax.swing.JTextField" name="txtBien" />
+    <Component class="javax.swing.JComboBox" name="cboLoai">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="3">
+            <StringItem index="0" value="Xe giường nằm" />
+            <StringItem index="1" value="Xe ghế ngồi" />
+            <StringItem index="2" value="Xe limousine" />
+          </StringArray>
+        </Property>
+        <Property name="editable" type="boolean" value="true" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblGhe">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Số ghế" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblStatus">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tình trạng xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtGhe" />
+    <Component class="javax.swing.JComboBox" name="cboTrangThai">
+      <Properties>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="3">
+            <StringItem index="0" value="Đang hoạt động" />
+            <StringItem index="1" value="Đang bảo dưỡng" />
+            <StringItem index="2" value="Ngừng hoạt động" />
+          </StringArray>
+        </Property>
+        <Property name="editable" type="boolean" value="true" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnThem">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Thêm" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="12" green="69" blue="97" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnSua">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Sửa" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="12" green="69" blue="97" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnXoa">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Xóa" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ad" green="3a" blue="3a" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnMoi">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Làm mới" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblList">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Danh sách xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="19" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtTim" />
+    <Component class="javax.swing.JButton" name="btnTim">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Tìm" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="12" green="69" blue="97" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scrollBang">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="bang" />
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="tong">
+      <Properties>
+        <Property name="text" type="java.lang.String" value=" " />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="0" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

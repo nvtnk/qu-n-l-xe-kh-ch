@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Form version="1.3" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3" />
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+  </SyntheticProperties>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblTitle" min="580" pref="580" max="580" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="630" pref="630" max="630" attributes="0" />
+            <Component id="lblAccount" min="170" pref="170" max="170" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="808" pref="808" max="808" attributes="0" />
+            <Component id="btnLogout" min="130" pref="130" max="130" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="lblChoose" min="700" pref="700" max="700" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="btnCN1" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="btnCN2" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="644" pref="644" max="644" attributes="0" />
+            <Component id="btnCN3" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="btnCN4" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="334" pref="334" max="334" attributes="0" />
+            <Component id="btnCN5" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="644" pref="644" max="644" attributes="0" />
+            <Component id="btnCN6" min="290" pref="290" max="290" attributes="0" />
+          </Group>
+        </Group>
+        <EmptySpace min="24" pref="24" max="24" attributes="0" />
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <Group type="103" attributes="0">
+            <EmptySpace min="18" pref="18" max="18" attributes="0" />
+            <Component id="lblTitle" min="40" pref="40" max="40" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="20" pref="20" max="20" attributes="0" />
+            <Component id="lblAccount" min="34" pref="34" max="34" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="18" pref="18" max="18" attributes="0" />
+            <Component id="btnLogout" min="38" pref="38" max="38" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="70" pref="70" max="70" attributes="0" />
+            <Component id="lblChoose" min="32" pref="32" max="32" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="120" pref="120" max="120" attributes="0" />
+            <Component id="btnCN1" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="120" pref="120" max="120" attributes="0" />
+            <Component id="btnCN2" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="120" pref="120" max="120" attributes="0" />
+            <Component id="btnCN3" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="270" pref="270" max="270" attributes="0" />
+            <Component id="btnCN4" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="270" pref="270" max="270" attributes="0" />
+            <Component id="btnCN5" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+          <Group type="103" attributes="0">
+            <EmptySpace min="270" pref="270" max="270" attributes="0" />
+            <Component id="btnCN6" min="125" pref="125" max="125" attributes="0" />
+          </Group>
+        </Group>
+        <EmptySpace min="40" pref="40" max="40" attributes="0" />
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblTitle">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Quản lý xe khách" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="26" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAccount">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="14" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnLogout">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Đăng xuất" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="57" green="69" blue="7e" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblChoose">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Chọn chức năng" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="20" style="1" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="1. Quản lý xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="12" green="69" blue="97" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN2">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="2. Quản lý tài xế" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="e5" green="ee" blue="f5" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN3">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="3. Quản lý trạm xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="e5" green="ee" blue="f5" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN4">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="4. Quản lý chuyến xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="e5" green="ee" blue="f5" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN5">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="5. Quản lý vé xe" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="e5" green="ee" blue="f5" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnCN6">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="6. Quản lý bảo dưỡng và sửa chữa" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="15" style="1" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="e5" green="ee" blue="f5" type="rgb" />
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="14" green="30" blue="4b" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
