@@ -121,6 +121,9 @@ public class TrangChu extends javax.swing.JFrame {
         if (so == 0) {
             new QuanLyXe(hoTen).setVisible(true);
             dispose();
+        } else if (so == 1) {
+            new QuanLyTaiXe(hoTen).setVisible(true);
+            dispose();
         } else {
             JOptionPane.showMessageDialog(this, ten + " chưa được triển khai trong dự án này.",
                     "Chức năng " + (so + 1), JOptionPane.INFORMATION_MESSAGE);

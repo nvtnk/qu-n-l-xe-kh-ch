@@ -27,66 +27,111 @@ public class LoginForm extends javax.swing.JFrame {
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
+
         lblTitle = new javax.swing.JLabel();
-        lblTitle.setForeground(new java.awt.Color(20, 48, 75));
-        lblTitle.setText("Quản lý xe khách");
-        lblTitle.setFont(new java.awt.Font("Segoe UI", 1, 26));
         lblSubtitle = new javax.swing.JLabel();
-        lblSubtitle.setForeground(new java.awt.Color(87, 105, 126));
-        lblSubtitle.setText("Đăng nhập vào hệ thống");
-        lblSubtitle.setFont(new java.awt.Font("Segoe UI", 0, 15));
         lblUser = new javax.swing.JLabel();
-        lblUser.setText("Tên đăng nhập");
-        lblUser.setFont(new java.awt.Font("Segoe UI", 1, 14));
         txtUser = new javax.swing.JTextField();
         lblPass = new javax.swing.JLabel();
-        lblPass.setText("Mật khẩu");
-        lblPass.setFont(new java.awt.Font("Segoe UI", 1, 14));
         pwdPass = new javax.swing.JPasswordField();
         chkShow = new javax.swing.JCheckBox();
-        chkShow.setText("Hiện mật khẩu");
-        chkShow.setFont(new java.awt.Font("Segoe UI", 0, 14));
         thongBao = new javax.swing.JLabel();
+        btnLogin = new javax.swing.JButton();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        lblTitle.setFont(new java.awt.Font("Segoe UI", 1, 26)); // NOI18N
+        lblTitle.setForeground(new java.awt.Color(20, 48, 75));
+        lblTitle.setText("Quản lý xe khách");
+
+        lblSubtitle.setFont(new java.awt.Font("Segoe UI", 0, 15)); // NOI18N
+        lblSubtitle.setForeground(new java.awt.Color(87, 105, 126));
+        lblSubtitle.setText("Đăng nhập vào hệ thống");
+
+        lblUser.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblUser.setText("Tên đăng nhập");
+
+        txtUser.addActionListener(this::txtUserActionPerformed);
+
+        lblPass.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblPass.setText("Mật khẩu");
+
+        pwdPass.addActionListener(this::pwdPassActionPerformed);
+
+        chkShow.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        chkShow.setText("Hiện mật khẩu");
+
+        thongBao.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
         thongBao.setForeground(new java.awt.Color(176, 48, 48));
         thongBao.setText(" ");
-        thongBao.setFont(new java.awt.Font("Segoe UI", 0, 13));
-        btnLogin = new javax.swing.JButton();
+
         btnLogin.setBackground(new java.awt.Color(18, 105, 151));
+        btnLogin.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
         btnLogin.setForeground(new java.awt.Color(255, 255, 255));
         btnLogin.setText("Đăng nhập");
-        btnLogin.setFont(new java.awt.Font("Segoe UI", 1, 15));
-        setDefaultCloseOperation(3);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
-            layout.createSequentialGroup()
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(lblTitle, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(lblSubtitle, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(lblUser, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(txtUser, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(lblPass, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(pwdPass, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(chkShow, 200, 200, 200))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(thongBao, 440, 440, 440))
-                .addGroup(layout.createSequentialGroup().addGap(30).addComponent(btnLogin, 440, 440, 440)))
-            .addGap(30));
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(30, 30, 30)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblTitle, 440, 440, 440)
+                    .addComponent(lblSubtitle, 440, 440, 440)
+                    .addComponent(lblUser, 440, 440, 440)
+                    .addComponent(txtUser, 440, 440, 440)
+                    .addComponent(lblPass, 440, 440, 440)
+                    .addComponent(pwdPass, 440, 440, 440)
+                    .addComponent(chkShow, 200, 200, 200)
+                    .addComponent(thongBao, 440, 440, 440)
+                    .addComponent(btnLogin, 440, 440, 440))
+                .addContainerGap(49, Short.MAX_VALUE))
+        );
         layout.setVerticalGroup(
-            layout.createSequentialGroup()
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup().addGap(22).addComponent(lblTitle, 42, 42, 42))
-                .addGroup(layout.createSequentialGroup().addGap(68).addComponent(lblSubtitle, 26, 26, 26))
-                .addGroup(layout.createSequentialGroup().addGap(110).addComponent(lblUser, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(136).addComponent(txtUser, 36, 36, 36))
-                .addGroup(layout.createSequentialGroup().addGap(185).addComponent(lblPass, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(211).addComponent(pwdPass, 36, 36, 36))
-                .addGroup(layout.createSequentialGroup().addGap(252).addComponent(chkShow, 28, 28, 28))
-                .addGroup(layout.createSequentialGroup().addGap(283).addComponent(thongBao, 26, 26, 26))
-                .addGroup(layout.createSequentialGroup().addGap(320).addComponent(btnLogin, 42, 42, 42)))
-            .addGap(23));
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(22, 22, 22)
+                        .addComponent(lblTitle, 42, 42, 42))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(68, 68, 68)
+                        .addComponent(lblSubtitle, 26, 26, 26))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(110, 110, 110)
+                        .addComponent(lblUser, 22, 22, 22))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(136, 136, 136)
+                        .addComponent(txtUser, 36, 36, 36))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(185, 185, 185)
+                        .addComponent(lblPass, 22, 22, 22))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(211, 211, 211)
+                        .addComponent(pwdPass, 36, 36, 36))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(252, 252, 252)
+                        .addComponent(chkShow, 28, 28, 28))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(283, 283, 283)
+                        .addComponent(thongBao, 26, 26, 26))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(320, 320, 320)
+                        .addComponent(btnLogin, 42, 42, 42)))
+                .addContainerGap(45, Short.MAX_VALUE))
+        );
+
         pack();
-    }
-    // </editor-fold>//GEN-END:initComponents
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void txtUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtUserActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtUserActionPerformed
+
+    private void pwdPassActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_pwdPassActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_pwdPassActionPerformed
 
     private void dangNhap() {
         String user = txtUser.getText().trim();
@@ -119,14 +164,14 @@ public class LoginForm extends javax.swing.JFrame {
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel lblTitle;
-    private javax.swing.JLabel lblSubtitle;
-    private javax.swing.JLabel lblUser;
-    private javax.swing.JTextField txtUser;
-    private javax.swing.JLabel lblPass;
-    private javax.swing.JPasswordField pwdPass;
-    private javax.swing.JCheckBox chkShow;
-    private javax.swing.JLabel thongBao;
     private javax.swing.JButton btnLogin;
+    private javax.swing.JCheckBox chkShow;
+    private javax.swing.JLabel lblPass;
+    private javax.swing.JLabel lblSubtitle;
+    private javax.swing.JLabel lblTitle;
+    private javax.swing.JLabel lblUser;
+    private javax.swing.JPasswordField pwdPass;
+    private javax.swing.JLabel thongBao;
+    private javax.swing.JTextField txtUser;
     // End of variables declaration//GEN-END:variables
 }

@@ -52,144 +52,264 @@ public class QuanLyXe extends javax.swing.JFrame {
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
+
         lblTitle = new javax.swing.JLabel();
-        lblTitle.setForeground(new java.awt.Color(20, 48, 75));
-        lblTitle.setText("Quản lý xe");
-        lblTitle.setFont(new java.awt.Font("Segoe UI", 1, 25));
         lblAccount = new javax.swing.JLabel();
-        lblAccount.setForeground(new java.awt.Color(87, 105, 126));
-        lblAccount.setText("");
-        lblAccount.setFont(new java.awt.Font("Segoe UI", 0, 14));
         btnBack = new javax.swing.JButton();
-        btnBack.setBackground(new java.awt.Color(87, 105, 126));
-        btnBack.setForeground(new java.awt.Color(255, 255, 255));
-        btnBack.setText("Về trang chính");
-        btnBack.setFont(new java.awt.Font("Segoe UI", 1, 15));
         lblInfo = new javax.swing.JLabel();
-        lblInfo.setForeground(new java.awt.Color(20, 48, 75));
-        lblInfo.setText("Thông tin xe");
-        lblInfo.setFont(new java.awt.Font("Segoe UI", 1, 19));
         lblMa = new javax.swing.JLabel();
-        lblMa.setText("Mã xe");
-        lblMa.setFont(new java.awt.Font("Segoe UI", 0, 14));
         lblBien = new javax.swing.JLabel();
-        lblBien.setText("Biển số");
-        lblBien.setFont(new java.awt.Font("Segoe UI", 0, 14));
         lblLoai = new javax.swing.JLabel();
-        lblLoai.setText("Loại xe");
-        lblLoai.setFont(new java.awt.Font("Segoe UI", 0, 14));
         txtMa = new javax.swing.JTextField();
         txtBien = new javax.swing.JTextField();
         cboLoai = new javax.swing.JComboBox();
-        cboLoai.setModel(new javax.swing.DefaultComboBoxModel(new String[]{"Xe giường nằm", "Xe ghế ngồi", "Xe limousine"}));
-        cboLoai.setEditable(true);
         lblGhe = new javax.swing.JLabel();
-        lblGhe.setText("Số ghế");
-        lblGhe.setFont(new java.awt.Font("Segoe UI", 0, 14));
         lblStatus = new javax.swing.JLabel();
-        lblStatus.setText("Tình trạng xe");
-        lblStatus.setFont(new java.awt.Font("Segoe UI", 0, 14));
         txtGhe = new javax.swing.JTextField();
         cboTrangThai = new javax.swing.JComboBox();
-        cboTrangThai.setModel(new javax.swing.DefaultComboBoxModel(new String[]{"Đang hoạt động", "Đang bảo dưỡng", "Ngừng hoạt động"}));
-        cboTrangThai.setEditable(true);
         btnThem = new javax.swing.JButton();
-        btnThem.setBackground(new java.awt.Color(18, 105, 151));
-        btnThem.setForeground(new java.awt.Color(255, 255, 255));
-        btnThem.setText("Thêm");
-        btnThem.setFont(new java.awt.Font("Segoe UI", 1, 15));
         btnSua = new javax.swing.JButton();
-        btnSua.setBackground(new java.awt.Color(18, 105, 151));
-        btnSua.setForeground(new java.awt.Color(255, 255, 255));
-        btnSua.setText("Sửa");
-        btnSua.setFont(new java.awt.Font("Segoe UI", 1, 15));
         btnXoa = new javax.swing.JButton();
-        btnXoa.setBackground(new java.awt.Color(173, 58, 58));
-        btnXoa.setForeground(new java.awt.Color(255, 255, 255));
-        btnXoa.setText("Xóa");
-        btnXoa.setFont(new java.awt.Font("Segoe UI", 1, 15));
         btnMoi = new javax.swing.JButton();
-        btnMoi.setBackground(new java.awt.Color(87, 105, 126));
-        btnMoi.setForeground(new java.awt.Color(255, 255, 255));
-        btnMoi.setText("Làm mới");
-        btnMoi.setFont(new java.awt.Font("Segoe UI", 1, 15));
         lblList = new javax.swing.JLabel();
-        lblList.setForeground(new java.awt.Color(20, 48, 75));
-        lblList.setText("Danh sách xe");
-        lblList.setFont(new java.awt.Font("Segoe UI", 1, 19));
         txtTim = new javax.swing.JTextField();
         btnTim = new javax.swing.JButton();
+        scrollBang = new javax.swing.JScrollPane();
+        bang = new javax.swing.JTable();
+        tong = new javax.swing.JLabel();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.DO_NOTHING_ON_CLOSE);
+
+        lblTitle.setFont(new java.awt.Font("Segoe UI", 1, 25)); // NOI18N
+        lblTitle.setForeground(new java.awt.Color(20, 48, 75));
+        lblTitle.setText("Quản lý xe");
+
+        lblAccount.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblAccount.setForeground(new java.awt.Color(87, 105, 126));
+
+        btnBack.setBackground(new java.awt.Color(87, 105, 126));
+        btnBack.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        btnBack.setForeground(new java.awt.Color(255, 255, 255));
+        btnBack.setText("Về trang chính");
+
+        lblInfo.setFont(new java.awt.Font("Segoe UI", 1, 19)); // NOI18N
+        lblInfo.setForeground(new java.awt.Color(20, 48, 75));
+        lblInfo.setText("Thông tin xe");
+
+        lblMa.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblMa.setText("Mã xe");
+
+        lblBien.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblBien.setText("Biển số");
+
+        lblLoai.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblLoai.setText("Loại xe");
+
+        txtMa.addActionListener(this::txtMaActionPerformed);
+
+        cboLoai.setEditable(true);
+        cboLoai.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Xe giường nằm", "Xe ghế ngồi", "Xe limousine" }));
+
+        lblGhe.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblGhe.setText("Số ghế");
+
+        lblStatus.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        lblStatus.setText("Tình trạng xe");
+
+        cboTrangThai.setEditable(true);
+        cboTrangThai.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Đang hoạt động", "Đang bảo dưỡng", "Ngừng hoạt động" }));
+
+        btnThem.setBackground(new java.awt.Color(18, 105, 151));
+        btnThem.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        btnThem.setForeground(new java.awt.Color(255, 255, 255));
+        btnThem.setText("Thêm");
+
+        btnSua.setBackground(new java.awt.Color(18, 105, 151));
+        btnSua.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        btnSua.setForeground(new java.awt.Color(255, 255, 255));
+        btnSua.setText("Sửa");
+
+        btnXoa.setBackground(new java.awt.Color(173, 58, 58));
+        btnXoa.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        btnXoa.setForeground(new java.awt.Color(255, 255, 255));
+        btnXoa.setText("Xóa");
+
+        btnMoi.setBackground(new java.awt.Color(87, 105, 126));
+        btnMoi.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
+        btnMoi.setForeground(new java.awt.Color(255, 255, 255));
+        btnMoi.setText("Làm mới");
+
+        lblList.setFont(new java.awt.Font("Segoe UI", 1, 19)); // NOI18N
+        lblList.setForeground(new java.awt.Color(20, 48, 75));
+        lblList.setText("Danh sách xe");
+
         btnTim.setBackground(new java.awt.Color(18, 105, 151));
+        btnTim.setFont(new java.awt.Font("Segoe UI", 1, 15)); // NOI18N
         btnTim.setForeground(new java.awt.Color(255, 255, 255));
         btnTim.setText("Tìm");
-        btnTim.setFont(new java.awt.Font("Segoe UI", 1, 15));
-        bang = new javax.swing.JTable();
-        scrollBang = new javax.swing.JScrollPane();
+
         scrollBang.setViewportView(bang);
-        tong = new javax.swing.JLabel();
+
+        tong.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         tong.setForeground(new java.awt.Color(87, 105, 126));
         tong.setText(" ");
-        tong.setFont(new java.awt.Font("Segoe UI", 0, 14));
-        setDefaultCloseOperation(0);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
-            layout.createSequentialGroup()
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(lblTitle, 580, 580, 580))
-                .addGroup(layout.createSequentialGroup().addGap(610).addComponent(lblAccount, 170, 170, 170))
-                .addGroup(layout.createSequentialGroup().addGap(790).addComponent(btnBack, 148, 148, 148))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(lblInfo, 400, 400, 400))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(lblMa, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(334).addComponent(lblBien, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(644).addComponent(lblLoai, 294, 294, 294))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(txtMa, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(334).addComponent(txtBien, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(644).addComponent(cboLoai, 294, 294, 294))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(lblGhe, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(334).addComponent(lblStatus, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(txtGhe, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(334).addComponent(cboTrangThai, 280, 280, 280))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(btnThem, 110, 110, 110))
-                .addGroup(layout.createSequentialGroup().addGap(144).addComponent(btnSua, 110, 110, 110))
-                .addGroup(layout.createSequentialGroup().addGap(264).addComponent(btnXoa, 110, 110, 110))
-                .addGroup(layout.createSequentialGroup().addGap(384).addComponent(btnMoi, 130, 130, 130))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(lblList, 400, 400, 400))
-                .addGroup(layout.createSequentialGroup().addGap(586).addComponent(txtTim, 230, 230, 230))
-                .addGroup(layout.createSequentialGroup().addGap(826).addComponent(btnTim, 112, 112, 112))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(scrollBang, 914, 914, 914))
-                .addGroup(layout.createSequentialGroup().addGap(24).addComponent(tong, 700, 700, 700)))
-            .addGap(24));
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(lblTitle, 580, 580, 580))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(610, 610, 610)
+                        .addComponent(lblAccount, 170, 170, 170))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(790, 790, 790)
+                        .addComponent(btnBack, 148, 148, 148))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(lblInfo, 400, 400, 400))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(lblMa, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(334, 334, 334)
+                        .addComponent(lblBien, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(644, 644, 644)
+                        .addComponent(lblLoai, 294, 294, 294))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(txtMa, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(334, 334, 334)
+                        .addComponent(txtBien, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(644, 644, 644)
+                        .addComponent(cboLoai, 294, 294, 294))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(lblGhe, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(334, 334, 334)
+                        .addComponent(lblStatus, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(txtGhe, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(334, 334, 334)
+                        .addComponent(cboTrangThai, 280, 280, 280))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(btnThem, 110, 110, 110))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(144, 144, 144)
+                        .addComponent(btnSua, 110, 110, 110))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(264, 264, 264)
+                        .addComponent(btnXoa, 110, 110, 110))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(384, 384, 384)
+                        .addComponent(btnMoi, 130, 130, 130))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(lblList, 400, 400, 400))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(586, 586, 586)
+                        .addComponent(txtTim, 230, 230, 230))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(826, 826, 826)
+                        .addComponent(btnTim, 112, 112, 112))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(scrollBang, 914, 914, 914))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(tong, 700, 700, 700)))
+                .addContainerGap(31, Short.MAX_VALUE))
+        );
         layout.setVerticalGroup(
-            layout.createSequentialGroup()
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup().addGap(14).addComponent(lblTitle, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(16).addComponent(lblAccount, 32, 32, 32))
-                .addGroup(layout.createSequentialGroup().addGap(14).addComponent(btnBack, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(62).addComponent(lblInfo, 28, 28, 28))
-                .addGroup(layout.createSequentialGroup().addGap(98).addComponent(lblMa, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(98).addComponent(lblBien, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(98).addComponent(lblLoai, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(122).addComponent(txtMa, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(122).addComponent(txtBien, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(122).addComponent(cboLoai, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(166).addComponent(lblGhe, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(166).addComponent(lblStatus, 22, 22, 22))
-                .addGroup(layout.createSequentialGroup().addGap(190).addComponent(txtGhe, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(190).addComponent(cboTrangThai, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(238).addComponent(btnThem, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(238).addComponent(btnSua, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(238).addComponent(btnXoa, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(238).addComponent(btnMoi, 38, 38, 38))
-                .addGroup(layout.createSequentialGroup().addGap(292).addComponent(lblList, 30, 30, 30))
-                .addGroup(layout.createSequentialGroup().addGap(292).addComponent(txtTim, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(292).addComponent(btnTim, 34, 34, 34))
-                .addGroup(layout.createSequentialGroup().addGap(338).addComponent(scrollBang, 270, 270, 270))
-                .addGroup(layout.createSequentialGroup().addGap(618).addComponent(tong, 26, 26, 26)))
-            .addGap(18));
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(14, 14, 14)
+                .addComponent(lblTitle, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(16, 16, 16)
+                .addComponent(lblAccount, 32, 32, 32))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(14, 14, 14)
+                .addComponent(btnBack, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(62, 62, 62)
+                .addComponent(lblInfo, 28, 28, 28))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(98, 98, 98)
+                .addComponent(lblMa, 22, 22, 22))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(98, 98, 98)
+                .addComponent(lblBien, 22, 22, 22))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(98, 98, 98)
+                .addComponent(lblLoai, 22, 22, 22))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(122, 122, 122)
+                .addComponent(txtMa, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(122, 122, 122)
+                .addComponent(txtBien, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(122, 122, 122)
+                .addComponent(cboLoai, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(166, 166, 166)
+                .addComponent(lblGhe, 22, 22, 22))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(166, 166, 166)
+                .addComponent(lblStatus, 22, 22, 22))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(190, 190, 190)
+                .addComponent(txtGhe, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(190, 190, 190)
+                .addComponent(cboTrangThai, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(238, 238, 238)
+                .addComponent(btnThem, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(238, 238, 238)
+                .addComponent(btnSua, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(238, 238, 238)
+                .addComponent(btnXoa, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(238, 238, 238)
+                .addComponent(btnMoi, 38, 38, 38))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(292, 292, 292)
+                .addComponent(lblList, 30, 30, 30))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(292, 292, 292)
+                .addComponent(txtTim, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(292, 292, 292)
+                .addComponent(btnTim, 34, 34, 34))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(338, 338, 338)
+                .addComponent(scrollBang, 270, 270, 270))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(618, 618, 618)
+                .addComponent(tong, 26, 26, 26))
+        );
+
         pack();
-    }
-    // </editor-fold>//GEN-END:initComponents
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void txtMaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtMaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtMaActionPerformed
 
     private void veTrangChu(String hoTen) {
         new TrangChu(hoTen).setVisible(true);
@@ -284,29 +404,29 @@ public class QuanLyXe extends javax.swing.JFrame {
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel lblTitle;
-    private javax.swing.JLabel lblAccount;
-    private javax.swing.JButton btnBack;
-    private javax.swing.JLabel lblInfo;
-    private javax.swing.JLabel lblMa;
-    private javax.swing.JLabel lblBien;
-    private javax.swing.JLabel lblLoai;
-    private javax.swing.JTextField txtMa;
-    private javax.swing.JTextField txtBien;
-    private javax.swing.JComboBox cboLoai;
-    private javax.swing.JLabel lblGhe;
-    private javax.swing.JLabel lblStatus;
-    private javax.swing.JTextField txtGhe;
-    private javax.swing.JComboBox cboTrangThai;
-    private javax.swing.JButton btnThem;
-    private javax.swing.JButton btnSua;
-    private javax.swing.JButton btnXoa;
-    private javax.swing.JButton btnMoi;
-    private javax.swing.JLabel lblList;
-    private javax.swing.JTextField txtTim;
-    private javax.swing.JButton btnTim;
     private javax.swing.JTable bang;
+    private javax.swing.JButton btnBack;
+    private javax.swing.JButton btnMoi;
+    private javax.swing.JButton btnSua;
+    private javax.swing.JButton btnThem;
+    private javax.swing.JButton btnTim;
+    private javax.swing.JButton btnXoa;
+    private javax.swing.JComboBox cboLoai;
+    private javax.swing.JComboBox cboTrangThai;
+    private javax.swing.JLabel lblAccount;
+    private javax.swing.JLabel lblBien;
+    private javax.swing.JLabel lblGhe;
+    private javax.swing.JLabel lblInfo;
+    private javax.swing.JLabel lblList;
+    private javax.swing.JLabel lblLoai;
+    private javax.swing.JLabel lblMa;
+    private javax.swing.JLabel lblStatus;
+    private javax.swing.JLabel lblTitle;
     private javax.swing.JScrollPane scrollBang;
     private javax.swing.JLabel tong;
+    private javax.swing.JTextField txtBien;
+    private javax.swing.JTextField txtGhe;
+    private javax.swing.JTextField txtMa;
+    private javax.swing.JTextField txtTim;
     // End of variables declaration//GEN-END:variables
 }

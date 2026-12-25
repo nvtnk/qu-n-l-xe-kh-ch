@@ -1,171 +1,173 @@
-<?xml version='1.0' encoding='utf-8'?>
-<Form version="1.3" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+<?xml version="1.0" encoding="utf-8"?>
+<Form version="1.3" maxVersion="1.3" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
   <Properties>
     <Property name="defaultCloseOperation" type="int" value="3" />
   </Properties>
   <SyntheticProperties>
     <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+    <SyntheticProperty name="generateCenter" type="boolean" value="false" />
   </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
   <Layout>
     <DimensionLayout dim="0">
-      <Group type="103" groupAlignment="0" attributes="0">
-        <Group type="102" attributes="0">
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="lblTitle" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="lblSubtitle" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="lblUser" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="txtUser" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="lblPass" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="pwdPass" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="chkShow" min="200" pref="200" max="200" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="thongBao" min="440" pref="440" max="440" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="30" pref="30" max="30" attributes="0" />
-            <Component id="btnLogin" min="440" pref="440" max="440" attributes="0" />
+      <Group type="102" groupAlignment="0" attributes="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="30" pref="30" max="-2" attributes="0" />
+            <Group type="102" groupAlignment="0" attributes="0">
+              <Component id="lblTitle" min="440" pref="440" max="440" attributes="0" />
+              <Component id="lblSubtitle" min="440" pref="440" max="440" attributes="0" />
+              <Component id="lblUser" min="440" pref="440" max="440" attributes="0" />
+              <Component id="txtUser" min="440" pref="440" max="440" attributes="0" />
+              <Component id="lblPass" min="440" pref="440" max="440" attributes="0" />
+              <Component id="pwdPass" min="440" pref="440" max="440" attributes="0" />
+              <Component id="chkShow" min="200" pref="200" max="200" attributes="0" />
+              <Component id="thongBao" min="440" pref="440" max="440" attributes="0" />
+              <Component id="btnLogin" min="440" pref="440" max="440" attributes="0" />
+            </Group>
+            <EmptySpace pref="49" max="32767" attributes="0" />
           </Group>
         </Group>
-        <EmptySpace min="30" pref="30" max="30" attributes="0" />
       </Group>
     </DimensionLayout>
     <DimensionLayout dim="1">
-      <Group type="103" groupAlignment="0" attributes="0">
-        <Group type="102" attributes="0">
-          <Group type="103" attributes="0">
-            <EmptySpace min="22" pref="22" max="22" attributes="0" />
-            <Component id="lblTitle" min="42" pref="42" max="42" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="68" pref="68" max="68" attributes="0" />
-            <Component id="lblSubtitle" min="26" pref="26" max="26" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="110" pref="110" max="110" attributes="0" />
-            <Component id="lblUser" min="22" pref="22" max="22" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="136" pref="136" max="136" attributes="0" />
-            <Component id="txtUser" min="36" pref="36" max="36" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="185" pref="185" max="185" attributes="0" />
-            <Component id="lblPass" min="22" pref="22" max="22" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="211" pref="211" max="211" attributes="0" />
-            <Component id="pwdPass" min="36" pref="36" max="36" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="252" pref="252" max="252" attributes="0" />
-            <Component id="chkShow" min="28" pref="28" max="28" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="283" pref="283" max="283" attributes="0" />
-            <Component id="thongBao" min="26" pref="26" max="26" attributes="0" />
-          </Group>
-          <Group type="103" attributes="0">
-            <EmptySpace min="320" pref="320" max="320" attributes="0" />
-            <Component id="btnLogin" min="42" pref="42" max="42" attributes="0" />
+      <Group type="102" groupAlignment="0" attributes="0">
+        <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" attributes="0">
+            <Group type="102" groupAlignment="0" attributes="0">
+              <Group type="102" attributes="0">
+                <EmptySpace min="22" pref="22" max="22" attributes="0" />
+                <Component id="lblTitle" min="42" pref="42" max="42" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="68" pref="68" max="68" attributes="0" />
+                <Component id="lblSubtitle" min="26" pref="26" max="26" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="110" pref="110" max="110" attributes="0" />
+                <Component id="lblUser" min="22" pref="22" max="22" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="136" pref="136" max="136" attributes="0" />
+                <Component id="txtUser" min="36" pref="36" max="36" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="185" pref="185" max="185" attributes="0" />
+                <Component id="lblPass" min="22" pref="22" max="22" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="211" pref="211" max="211" attributes="0" />
+                <Component id="pwdPass" min="36" pref="36" max="36" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="252" pref="252" max="252" attributes="0" />
+                <Component id="chkShow" min="28" pref="28" max="28" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="283" pref="283" max="283" attributes="0" />
+                <Component id="thongBao" min="26" pref="26" max="26" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="320" pref="320" max="320" attributes="0" />
+                <Component id="btnLogin" min="42" pref="42" max="42" attributes="0" />
+              </Group>
+            </Group>
+            <EmptySpace pref="45" max="32767" attributes="0" />
           </Group>
         </Group>
-        <EmptySpace min="23" pref="23" max="23" attributes="0" />
       </Group>
     </DimensionLayout>
   </Layout>
   <SubComponents>
     <Component class="javax.swing.JLabel" name="lblTitle">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Quản lý xe khách" />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="26" style="1" />
         </Property>
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
-          <Color red="14" green="30" blue="4b" type="rgb" />
+          <Color blue="4b" green="30" red="14" type="rgb" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Quản lý xe khách" />
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="lblSubtitle">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Đăng nhập vào hệ thống" />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="15" style="0" />
         </Property>
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
-          <Color red="57" green="69" blue="7e" type="rgb" />
+          <Color blue="7e" green="69" red="57" type="rgb" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Đăng nhập vào hệ thống" />
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="lblUser">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Tên đăng nhập" />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="14" style="1" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Tên đăng nhập" />
       </Properties>
     </Component>
-    <Component class="javax.swing.JTextField" name="txtUser" />
+    <Component class="javax.swing.JTextField" name="txtUser">
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtUserActionPerformed" />
+      </Events>
+    </Component>
     <Component class="javax.swing.JLabel" name="lblPass">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Mật khẩu" />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="14" style="1" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Mật khẩu" />
       </Properties>
     </Component>
-    <Component class="javax.swing.JPasswordField" name="pwdPass" />
+    <Component class="javax.swing.JPasswordField" name="pwdPass">
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="pwdPassActionPerformed" />
+      </Events>
+    </Component>
     <Component class="javax.swing.JCheckBox" name="chkShow">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Hiện mật khẩu" />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="14" style="0" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Hiện mật khẩu" />
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="thongBao">
       <Properties>
-        <Property name="text" type="java.lang.String" value=" " />
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="13" style="0" />
         </Property>
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
-          <Color red="b0" green="30" blue="30" type="rgb" />
+          <Color blue="30" green="30" red="b0" type="rgb" />
         </Property>
+        <Property name="text" type="java.lang.String" value=" " />
       </Properties>
     </Component>
     <Component class="javax.swing.JButton" name="btnLogin">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Đăng nhập" />
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="97" green="69" red="12" type="rgb" />
+        </Property>
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="15" style="1" />
         </Property>
-        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
-          <Color red="12" green="69" blue="97" type="rgb" />
-        </Property>
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
-          <Color red="ff" green="ff" blue="ff" type="rgb" />
+          <Color blue="ff" green="ff" red="ff" type="rgb" />
         </Property>
+        <Property name="text" type="java.lang.String" value="Đăng nhập" />
       </Properties>
     </Component>
   </SubComponents>
