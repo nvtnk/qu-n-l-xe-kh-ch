@@ -29,12 +29,14 @@ Tài khoản demo mặc định là **admin**, mật khẩu **admin@2026**. Nế
 - Đăng nhập để mở trang chính với 6 nút chức năng.
 - Chọn Chức năng 1 để mở màn hình quản lý xe. Dùng Về trang chính để quay lại.
 - Chọn Chức năng 2 để mở màn hình quản lý tài xế. Dùng Về trang chính để quay lại.
-- Các chức năng 3–6 hiện hiển thị thông báo chưa triển khai.
+- Chọn Chức năng 3 để mở màn hình quản lý trạm xe. Dùng Về trang chính để quay lại.
+- Các chức năng 4–6 hiện hiển thị thông báo chưa triển khai.
 - Nhập mã xe, biển số, loại xe, số ghế và tình trạng rồi bấm Thêm.
 - Chọn một dòng để sửa hoặc xóa. Bấm Làm mới để nhập xe mới và xóa bộ lọc.
 - Xe đã được tham chiếu bởi chuyến xe hoặc bảo dưỡng sẽ không xóa được khi khóa ngoại của SQL gốc còn hiệu lực.
 - Nhập từ khóa theo mã, biển số, loại hoặc tình trạng rồi bấm Tìm.
 - Màn hình quản lý tài xế hỗ trợ thêm, sửa, xóa, tìm kiếm theo mã, họ tên, bằng lái, số điện thoại hoặc trạng thái. Không thể xóa tài xế đã được gán cho chuyến xe.
+- Màn hình quản lý trạm xe hỗ trợ thêm, sửa, xóa, lọc theo trạm đi/trạm đến và tìm kiếm theo mã, tên trạm, địa chỉ, số điện thoại hoặc loại trạm. Không thể xóa trạm xe đã được sử dụng trong chuyến xe.
 
 ## Cấu trúc
 
@@ -42,11 +44,13 @@ Tài khoản demo mặc định là **admin**, mật khẩu **admin@2026**. Nế
 - `src/app/model/Xe.java` — dữ liệu xe
 - `src/app/dao/XeDAO.java` — truy vấn và CRUD
 - `src/app/model/TaiXe.java` và `src/app/dao/TaiXeDAO.java` — dữ liệu và truy vấn tài xế
+- `src/app/model/TramXe.java` và `src/app/dao/TramXeDAO.java` — dữ liệu và truy vấn trạm xe
 - `src/app/dao/TaiKhoanDAO.java` — kiểm tra đăng nhập
 - `src/app/ui/LoginForm.java` — giao diện đăng nhập
 - `src/app/ui/TrangChu.java` — trang chính và các nút chức năng
 - `src/app/ui/QuanLyXe.java` — giao diện quản lý xe
 - `src/app/ui/QuanLyTaiXe.java` — giao diện kéo thả và quản lý tài xế
+- `src/app/ui/QuanLyTramXe.java` — giao diện quản lý trạm xe
 - `lib/mysql-connector-j.jar` — JDBC driver lấy từ dự án mẫu
 - `sql/quanlyxekhach_goc.sql` — SQL do bạn cung cấp
 
