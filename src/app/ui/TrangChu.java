@@ -127,13 +127,18 @@ public class TrangChu extends javax.swing.JFrame {
         } else if (so == 2) {
             new QuanLyTramXe(hoTen).setVisible(true);
             dispose();
-        } else {
+        } else if (so == 4) {
+            new QuanLyVeXe(hoTen).setVisible(true);
+            dispose();
+        } else if (so == 5) {
+            new QuanLyBaoDuong(hoTen).setVisible(true);
+            dispose();
+        }
+        else {
             JOptionPane.showMessageDialog(this, ten + " chưa được triển khai trong dự án này.",
                     "Chức năng " + (so + 1), JOptionPane.INFORMATION_MESSAGE);
-        }
-    }
-
-    private void dangXuat() {
+        }}
+        private void dangXuat() {
         if (JOptionPane.showConfirmDialog(this, "Bạn muốn đăng xuất?", "Xác nhận",
                 JOptionPane.YES_NO_OPTION) == JOptionPane.YES_OPTION) {
             new LoginForm().setVisible(true);
